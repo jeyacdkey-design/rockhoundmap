@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://rockhoundmap.org/sitemap.xml
+Sitemap: https://rockhoundmap.org/sitemap-index.xml
