@@ -1,0 +1,15 @@
+# Cache lifetimes (Cloudflare Pages / Netlify format).
+# GitHub Pages ignores this file and serves its own ~10 minute TTL;
+# these rules take effect if/when the site is hosted on Cloudflare Pages.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/maps/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/favicon.ico
+  Cache-Control: public, max-age=604800
+/favicon-96x96.png
+  Cache-Control: public, max-age=604800
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
